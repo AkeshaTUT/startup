@@ -1,0 +1,10 @@
+[package]
+name = "solana-pubkey-cli"
+version = "0.1.0"
+edition = "2021"
+description = "CLI-утилита для работы с Solana Public Key: валидация, байтовое представление и вычисление PDA"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+bs58 = "0.5"
+solana-pubkey = { version = "2.2", features = ["curve25519"] }
