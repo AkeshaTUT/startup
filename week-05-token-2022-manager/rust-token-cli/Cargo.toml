@@ -1,0 +1,5 @@
+[package]
+name = "rust-token-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Расчёт размера Token-2022 Mint + TokenMetadata и безопасная работа с decimals на Rust"
